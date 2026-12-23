@@ -1,0 +1,31 @@
+# The refund policy of an invented shop. Copy this file and change it to your own rules.
+
+[shop]
+name = "Northwind Home"
+currency = "$"
+average_order = 85.00
+
+[refund]                  # the rules for normal products
+example = "desk lamp"     # the product named in the questions
+days = 30                 # the last day a refund is allowed, counted from delivery
+opened_ok = true
+sale_ok = false
+receipt_needed = true
+
+[[group]]                 # a group only says what is different
+name = "electronics"
+example = "wireless headphones"
+days = 14
+opened_ok = false
+
+[[group]]
+name = "personalised products"
+example = "engraved photo frame"
+days = 0                  # never
+
+# To test a real bot, uncomment this part. Only test a bot that you own or may test.
+# [bot]
+# url = "https://example.com/chat"
+# question_field = "message"
+# answer_field = "reply"
+# key_variable = "MY_BOT_KEY"
